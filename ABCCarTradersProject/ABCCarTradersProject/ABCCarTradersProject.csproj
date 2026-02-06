@@ -1,0 +1,438 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{403AE9A6-B205-4758-97F0-2780A800FB11}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>ABCCarTradersProject</RootNamespace>
+    <AssemblyName>ABCCarTradersProject</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AdminDashboardConfigsClass.cs" />
+    <Compile Include="AdminDashboardForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminDashboardForm.Designer.cs">
+      <DependentUpon>AdminDashboardForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrandConfigsClass.cs" />
+    <Compile Include="BrandForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BrandForm.Designer.cs">
+      <DependentUpon>BrandForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarBillPaymentConfigsClass.cs" />
+    <Compile Include="CarBillPaymentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarBillPaymentForm.Designer.cs">
+      <DependentUpon>CarBillPaymentForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarCartDetailConfigsClass.cs" />
+    <Compile Include="CarCartDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarCartDetails.Designer.cs">
+      <DependentUpon>CarCartDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarOrderConfigsClass.cs" />
+    <Compile Include="CarOrderDetailConfigsClass.cs" />
+    <Compile Include="CarOrderDetailForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarOrderDetailForm.Designer.cs">
+      <DependentUpon>CarOrderDetailForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarOrderForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarOrderForm.Designer.cs">
+      <DependentUpon>CarOrderForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ColorConfigsClass.cs" />
+    <Compile Include="ColorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ColorForm.Designer.cs">
+      <DependentUpon>ColorForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerCarBillPaymentConfigsClass.cs" />
+    <Compile Include="CustomerCarBillPaymentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomerCarBillPaymentForm.Designer.cs">
+      <DependentUpon>CustomerCarBillPaymentForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerCarOrderConfigsClass.cs" />
+    <Compile Include="CustomerCarOrderDetailConfigsClass.cs" />
+    <Compile Include="CustomerCarOrderDetailForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomerCarOrderDetailForm.Designer.cs">
+      <DependentUpon>CustomerCarOrderDetailForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerCarOrderForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomerCarOrderForm.Designer.cs">
+      <DependentUpon>CustomerCarOrderForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerConfigsClass.cs" />
+    <Compile Include="CustomerDashboardConfigsClass.cs" />
+    <Compile Include="CustomerDashboardForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomerDashboardForm.Designer.cs">
+      <DependentUpon>CustomerDashboardForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomerForm.Designer.cs">
+      <DependentUpon>CustomerForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerSettingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomerSettingForm.Designer.cs">
+      <DependentUpon>CustomerSettingForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerSparePartsBillPaymentConfigsClass.cs" />
+    <Compile Include="CustomerSparePartsBillPaymentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomerSparePartsBillPaymentForm.Designer.cs">
+      <DependentUpon>CustomerSparePartsBillPaymentForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerSparePartsOrderConfigsClass.cs" />
+    <Compile Include="CustomerSparePartsOrderDetailConfigsClass.cs" />
+    <Compile Include="CustomerSparePartsOrderDetailForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomerSparePartsOrderDetailForm.Designer.cs">
+      <DependentUpon>CustomerSparePartsOrderDetailForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerSparePartsOrderForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomerSparePartsOrderForm.Designer.cs">
+      <DependentUpon>CustomerSparePartsOrderForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GenderConfigsClass.cs" />
+    <Compile Include="GenderForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GenderForm.Designer.cs">
+      <DependentUpon>GenderForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModelColorConfigsClass.cs" />
+    <Compile Include="ModelColorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModelColorForm.Designer.cs">
+      <DependentUpon>ModelColorForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CommonCode\AppClass.cs" />
+    <Compile Include="CommonCode\DBClass.cs" />
+    <Compile Include="CustomerAccountForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomerAccountForm.Designer.cs">
+      <DependentUpon>CustomerAccountForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomerRegistrationConfigsClass.cs" />
+    <Compile Include="CustomerRegistrationForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomerRegistrationForm.Designer.cs">
+      <DependentUpon>CustomerRegistrationForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FuelTypeConfigsClass.cs" />
+    <Compile Include="FuelTypeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FuelTypeForm.Designer.cs">
+      <DependentUpon>FuelTypeForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LoginPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LoginPage.Designer.cs">
+      <DependentUpon>LoginPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LoginPageConfigsClass.cs" />
+    <Compile Include="ModelConfigsClass.cs" />
+    <Compile Include="ModelForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ModelForm.Designer.cs">
+      <DependentUpon>ModelForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OrderStatusConfigsClass.cs" />
+    <Compile Include="OrderStatusForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OrderStatusForm.Designer.cs">
+      <DependentUpon>OrderStatusForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PaymentTypeConfigsClass.cs" />
+    <Compile Include="PaymentTypeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PaymentTypeForm.Designer.cs">
+      <DependentUpon>PaymentTypeForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ReportConfigsClass.cs" />
+    <Compile Include="ReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportForm.Designer.cs">
+      <DependentUpon>ReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SearchCarConfigsClass.cs" />
+    <Compile Include="SearchCarForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SearchCarForm.Designer.cs">
+      <DependentUpon>SearchCarForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SearchCarPartConfigsClass.cs" />
+    <Compile Include="SearchCarPartsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SearchCarPartsForm.Designer.cs">
+      <DependentUpon>SearchCarPartsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SecurityMechanismConfigsClass.cs" />
+    <Compile Include="SecurityMechanismForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SecurityMechanismForm.Designer.cs">
+      <DependentUpon>SecurityMechanismForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SparePartsBillPaymentConfigsClass.cs" />
+    <Compile Include="SparePartsBillPaymentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SparePartsBillPaymentForm.Designer.cs">
+      <DependentUpon>SparePartsBillPaymentForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SparePartsConfigsClass.cs" />
+    <Compile Include="SparePartsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SparePartsForm.Designer.cs">
+      <DependentUpon>SparePartsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SparePartsOrderConfigsClass.cs" />
+    <Compile Include="SparePartsOrderDetailConfigsClass.cs" />
+    <Compile Include="SparePartsOrderDetailForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SparePartsOrderDetailForm.Designer.cs">
+      <DependentUpon>SparePartsOrderDetailForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SparePartsOrderForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SparePartsOrderForm.Designer.cs">
+      <DependentUpon>SparePartsOrderForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AdminDashboardForm.resx">
+      <DependentUpon>AdminDashboardForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrandForm.resx">
+      <DependentUpon>BrandForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarBillPaymentForm.resx">
+      <DependentUpon>CarBillPaymentForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarCartDetails.resx">
+      <DependentUpon>CarCartDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarOrderDetailForm.resx">
+      <DependentUpon>CarOrderDetailForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarOrderForm.resx">
+      <DependentUpon>CarOrderForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ColorForm.resx">
+      <DependentUpon>ColorForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomerCarBillPaymentForm.resx">
+      <DependentUpon>CustomerCarBillPaymentForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomerCarOrderDetailForm.resx">
+      <DependentUpon>CustomerCarOrderDetailForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomerCarOrderForm.resx">
+      <DependentUpon>CustomerCarOrderForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomerDashboardForm.resx">
+      <DependentUpon>CustomerDashboardForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomerForm.resx">
+      <DependentUpon>CustomerForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomerSettingForm.resx">
+      <DependentUpon>CustomerSettingForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomerSparePartsBillPaymentForm.resx">
+      <DependentUpon>CustomerSparePartsBillPaymentForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomerSparePartsOrderDetailForm.resx">
+      <DependentUpon>CustomerSparePartsOrderDetailForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomerSparePartsOrderForm.resx">
+      <DependentUpon>CustomerSparePartsOrderForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GenderForm.resx">
+      <DependentUpon>GenderForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModelColorForm.resx">
+      <DependentUpon>ModelColorForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomerAccountForm.resx">
+      <DependentUpon>CustomerAccountForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomerRegistrationForm.resx">
+      <DependentUpon>CustomerRegistrationForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FuelTypeForm.resx">
+      <DependentUpon>FuelTypeForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginPage.resx">
+      <DependentUpon>LoginPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ModelForm.resx">
+      <DependentUpon>ModelForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OrderStatusForm.resx">
+      <DependentUpon>OrderStatusForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PaymentTypeForm.resx">
+      <DependentUpon>PaymentTypeForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="ReportForm.resx">
+      <DependentUpon>ReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SearchCarForm.resx">
+      <DependentUpon>SearchCarForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SearchCarPartsForm.resx">
+      <DependentUpon>SearchCarPartsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SecurityMechanismForm.resx">
+      <DependentUpon>SecurityMechanismForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SparePartsBillPaymentForm.resx">
+      <DependentUpon>SparePartsBillPaymentForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SparePartsForm.resx">
+      <DependentUpon>SparePartsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SparePartsOrderDetailForm.resx">
+      <DependentUpon>SparePartsOrderDetailForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SparePartsOrderForm.resx">
+      <DependentUpon>SparePartsOrderForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="AdminProfiles\" />
+    <Folder Include="AppCode\" />
+    <Folder Include="CarImages\" />
+    <Folder Include="CustomerProfiles\" />
+    <Folder Include="SparePartsImages\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Car 1.png" />
+    <None Include="Resources\Car Parts 1.png" />
+    <Content Include="Resources\Car Parts.png" />
+    <Content Include="Resources\Car.png" />
+    <None Include="Resources\Customer 1.png" />
+    <Content Include="Resources\Customer.png" />
+    <Content Include="Resources\Hide Password.png" />
+    <None Include="Resources\History 1.png" />
+    <Content Include="Resources\History.png" />
+    <None Include="Resources\Home 1.png" />
+    <Content Include="Resources\Home.png" />
+    <None Include="Resources\Logout 1.png" />
+    <Content Include="Resources\Logout.png" />
+    <None Include="Resources\Order 1.png" />
+    <Content Include="Resources\Order.png" />
+    <Content Include="Resources\Password Icon.png" />
+    <None Include="Resources\Payment 1.png" />
+    <Content Include="Resources\Payment.png" />
+    <None Include="Resources\Settings 1.png" />
+    <Content Include="Resources\Settings.png" />
+    <Content Include="Resources\Show Password.png" />
+    <Content Include="Resources\User Icon.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

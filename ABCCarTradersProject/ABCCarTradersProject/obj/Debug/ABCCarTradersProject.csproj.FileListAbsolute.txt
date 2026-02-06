@@ -1,0 +1,153 @@
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\bin\Debug\ABCCarTradersProject.exe.config
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\bin\Debug\ABCCarTradersProject.exe
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\bin\Debug\ABCCarTradersProject.pdb
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.csproj.AssemblyReference.cache
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerRegistrationForm.resources
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.Properties.Resources.resources
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.csproj.GenerateResource.cache
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.csproj.CoreCompileInputs.cache
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.exe
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.pdb
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.LoginPage.resources
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerAccountForm.resources
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.BrandForm.resources
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.FuelTypeForm.resources
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.ModelForm.resources
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.ColorForm.resources
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.ModelColorForm.resources
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerForm.resources
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.OrderStatusForm.resources
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.PaymentTypeForm.resources
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CarOrderForm.resources
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CarOrderDetailForm.resources
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CarBillPaymentForm.resources
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.SparePartsForm.resources
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.SparePartsOrderForm.resources
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.SparePartsOrderDetailForm.resources
+C:\Users\Dell\OneDrive\Desktop\New Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.SparePartsBillPaymentForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\bin\Debug\ABCCarTradersProject.exe.config
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\bin\Debug\ABCCarTradersProject.exe
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\bin\Debug\ABCCarTradersProject.pdb
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.csproj.AssemblyReference.cache
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.BrandForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CarBillPaymentForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CarOrderDetailForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CarOrderForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.ColorForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerDashboardForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.ModelColorForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerAccountForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerRegistrationForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.FuelTypeForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.LoginPage.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.ModelForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.OrderStatusForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.PaymentTypeForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.Properties.Resources.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.SparePartsBillPaymentForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.SparePartsForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.SparePartsOrderDetailForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.SparePartsOrderForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.csproj.GenerateResource.cache
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.csproj.CoreCompileInputs.cache
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.exe
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.pdb
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.GenderForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.AdminDashboardForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.SearchCarForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CarCartDetails.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.SearchCarPartsForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.SecurityMechanismForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.ReportForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerCarOrderForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerSparePartsOrderForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerCarOrderDetailForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerSparePartsOrderDetailForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerCarBillPaymentForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerSparePartsBillPaymentForm.resources
+C:\Users\Dell\OneDrive\Desktop\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerSettingForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\bin\Debug\ABCCarTradersProject.exe.config
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\bin\Debug\ABCCarTradersProject.exe
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\bin\Debug\ABCCarTradersProject.pdb
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.csproj.AssemblyReference.cache
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.AdminDashboardForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.BrandForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CarBillPaymentForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CarCartDetails.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CarOrderDetailForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CarOrderForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.ColorForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerCarBillPaymentForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerCarOrderDetailForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerCarOrderForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerDashboardForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerSettingForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerSparePartsBillPaymentForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerSparePartsOrderDetailForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerSparePartsOrderForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.GenderForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.ModelColorForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerAccountForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerRegistrationForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.FuelTypeForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.LoginPage.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.ModelForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.OrderStatusForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.PaymentTypeForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.Properties.Resources.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.ReportForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.SearchCarForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.SearchCarPartsForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.SecurityMechanismForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.SparePartsBillPaymentForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.SparePartsForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.SparePartsOrderDetailForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.SparePartsOrderForm.resources
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.csproj.GenerateResource.cache
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.csproj.CoreCompileInputs.cache
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.exe
+D:\My Course\Degree\Semester 01\Course Works\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.pdb
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\bin\Debug\ABCCarTradersProject.exe.config
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\bin\Debug\ABCCarTradersProject.exe
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\bin\Debug\ABCCarTradersProject.pdb
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.csproj.AssemblyReference.cache
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.AdminDashboardForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.BrandForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CarBillPaymentForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CarCartDetails.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CarOrderDetailForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CarOrderForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.ColorForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerCarBillPaymentForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerCarOrderDetailForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerCarOrderForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerDashboardForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerSettingForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerSparePartsBillPaymentForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerSparePartsOrderDetailForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerSparePartsOrderForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.GenderForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.ModelColorForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerAccountForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.CustomerRegistrationForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.FuelTypeForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.LoginPage.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.ModelForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.OrderStatusForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.PaymentTypeForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.Properties.Resources.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.ReportForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.SearchCarForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.SearchCarPartsForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.SecurityMechanismForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.SparePartsBillPaymentForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.SparePartsForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.SparePartsOrderDetailForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.SparePartsOrderForm.resources
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.csproj.GenerateResource.cache
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.csproj.CoreCompileInputs.cache
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.exe
+D:\My Studies\Degree\Courseworks\Semester 01\Application Development\AD Project\Project\ABCCarTradersProject\ABCCarTradersProject\obj\Debug\ABCCarTradersProject.pdb
